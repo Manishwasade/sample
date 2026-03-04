@@ -1,0 +1,20 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_B53E741F_B8C6_D7E6_41E2_2F8D688EF492.label = DayEnvironmentHDRI046_4K_TONEMAPPED
+panorama_B6CB349A_B8C6_70EF_41BB_38D7C9F0A465.label = test1
+
+## Skin
+
+### Button
+Button_A8F1F33A_B8C9_F02F_41C8_70E7452F76AC.label = 3d model 
+Button_A843F391_B8CB_D0FD_41BA_F0AED6DEB559.label = Orignal
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 2
